@@ -1,0 +1,37 @@
+/* ---------- Dark hero with 3D scene ---------- */
+.hero3d { position: relative; background: #070b1a; color: #fff; overflow: hidden; }
+.hero3d-bg { position: absolute; inset: 0; opacity: .7; }
+.hero3d-inner { position: relative; max-width: var(--max); margin: 0 auto; padding: 4.5rem 1.25rem 3.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; min-height: 640px; }
+.hero3d-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.3rem, 5vw, 3.8rem); line-height: 1.08; letter-spacing: -0.01em; margin: 0 0 1rem; max-width: 15ch; }
+.hero3d-title p { margin: 0; max-width: none; }
+.hero3d-copy .lead { color: #b6c0e2; }
+.hero3d .btn-ghost { color: #fff; border-color: rgba(255, 255, 255, .45); }
+.hero3d .btn-ghost:hover { background: #fff; color: #101a33; border-color: #fff; }
+
+.hero3d-visual { position: relative; display: flex; flex-direction: column; gap: .5rem; }
+.hero3d-stage { position: relative; height: 400px; }
+.hero3d-stage canvas { touch-action: pan-y; }
+
+.hero3d-panel { background: rgba(10, 16, 40, .62); backdrop-filter: blur(14px); border: 1px solid rgba(255, 255, 255, .14); border-radius: 18px; padding: 1rem 1.2rem 1.1rem; }
+.hero3d-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .7rem; }
+.hero3d-tabs button { background: transparent; border: 1px solid rgba(255, 255, 255, .25); color: #cfd8ff; border-radius: 999px; padding: .3rem .9rem; font: 500 .9rem var(--font-body); cursor: pointer; }
+.hero3d-tabs button.on { background: #fff; color: #101a33; border-color: #fff; }
+.hero3d-panel h2 { font-size: 1.15rem; margin: 0 0 .35rem; color: #fff; }
+.hero3d-panel p { margin: 0 0 .5rem; color: #b6c0e2; font-size: .95rem; }
+.hero3d-panel a { color: #ffc247; font-weight: 700; }
+.hero3d-hint { position: absolute; top: 0; right: .5rem; font-size: .85rem; color: #8f9bc4; pointer-events: none; }
+
+/* ---------- Dark bands ---------- */
+.band-dark { background: #070b1a; color: #fff; padding: 3.5rem 0; }
+.band-dark .band-inner { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+.band-dark h2 { color: #fff; }
+.svc-card { height: 100%; }
+.svc-card h3 { color: #fff; margin-bottom: .4rem; }
+.svc-card p { color: #b6c0e2; }
+.svc-card a { color: #ffc247; font-weight: 700; }
+
+@media (max-width: 860px) {
+  .hero3d-inner { grid-template-columns: 1fr; padding-top: 2.5rem; min-height: 0; }
+  .hero3d-stage { height: 340px; }
+  .hero3d-hint { display: none; }
+}
